@@ -9,6 +9,7 @@
 <p>
   <img src="docs/today.png" width="260" alt="Главный экран: тренировка на сегодня и норма еды">
   <img src="docs/workout.png" width="260" alt="Тренировка: зелёная подсказка к следующему подходу">
+  <img src="docs/program.png" width="260" alt="Программа: дни недели и схема работающих мышц">
   <img src="docs/growth.png" width="260" alt="Раздел «Рост мышц»: проверка недели">
 </p>
 
@@ -19,6 +20,7 @@
 **Тренировки**
 - Программа под цель, уровень, дни, время и оборудование. Плечи, бицепс и трицепс входят в неё наравне с базовыми упражнениями.
 - Зелёная подсказка к каждому подходу: вес, повторения, сколько оставить в запасе и сколько отдыхать. Она меняется по результату прошлого подхода.
+- Схема тела у каждого упражнения: какие мышцы работают, а какие помогают.
 - Таймер и подсчёт отдыха между подходами.
 - Упражнения можно заменять, добавлять и убирать прямо во время тренировки.
 - После тренировки: рекорды, разбор и веса, с которых начать в следующий раз.
@@ -68,6 +70,7 @@ React, TypeScript, Vite, Supabase. В этом репозитории лежит
 
 - A program for your goal, level, schedule and equipment, with direct shoulder and arm work.
 - Green hints for each set, based on how the last one went. Load increases need your approval, and pain never leads to a heavier suggestion.
+- A body map on every exercise shows the main and helper muscles.
 - Measured rest between sets. Swap, add or remove exercises mid-workout, and log sets offline.
 - Calorie and protein targets with the formula shown, 121 foods from USDA data and a sample day scaled to your target.
 - Charts, private progress photos and a weekly check of training, food and sleep.
