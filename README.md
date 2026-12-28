@@ -29,7 +29,7 @@ Screenshots show sample data.
 **Training**
 - A program built around your goal, level, training days and equipment, covering every major muscle, including shoulders and arms.
 - A green hint for each set: weight, reps, reps in reserve and rest. It adapts to how the last set went.
-- A 3D technique film for all 70 exercises from two sides: every muscle is visible and the working ones are red.
+- A 3D technique film for all 74 exercises from two sides: every muscle is visible and the working ones are red.
 - A rest timer that also records how long you actually rested.
 - Swap, add or remove exercises in the middle of a workout.
 - After the workout: records, a short review and the weights to start with next time.
@@ -114,7 +114,7 @@ Strength training carries a risk of injury. The program is created automatically
 - Программа под цель, уровень, дни и оборудование. Плечи, бицепс и трицепс входят в неё наравне с базовыми упражнениями.
 - Зелёная подсказка к каждому подходу: вес, повторения, сколько оставить в запасе и сколько отдыхать. Она меняется по результату прошлого подхода.
 - Пределы безопасности: до 8 упражнений и 22 подходов в день, не больше одного тяжёлого упражнения на поясницу, мягкий старт для новичков и после перерыва.
-- Объёмный ролик техники для всех 70 упражнений с двух сторон: видна каждая мышца, работающие выделены красным.
+- Объёмный ролик техники для всех 74 упражнений с двух сторон: видна каждая мышца, работающие выделены красным.
 - Таймер и подсчёт отдыха между подходами.
 - Упражнения можно заменять, добавлять и убирать прямо во время тренировки.
 - После тренировки: рекорды, разбор и веса, с которых начать в следующий раз.
