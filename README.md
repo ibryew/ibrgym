@@ -35,6 +35,7 @@ Screenshots show sample data.
 - Calorie and protein targets from the Mifflin–St Jeor formula, with the calculation shown.
 - 121 foods with [USDA FoodData Central](https://fdc.nal.usda.gov/) data, your own foods and saved meals.
 - A sample day with portions scaled to your target.
+- A weight-loss program: a moderate deficit, a weekly walking plan, a step goal that grows slowly and a first milestone. No deficit is planned under 18 or at a low weight.
 
 **Progress**
 - Charts for body weight, measurements and strength.
@@ -106,6 +107,7 @@ Strength training carries a risk of injury. The program is created automatically
 - Норма калорий и белка по формуле Миффлина — Сан-Жеора, с объяснением расчёта.
 - 121 продукт с данными [USDA FoodData Central](https://fdc.nal.usda.gov/), свои продукты и сохранённые блюда.
 - Пример дня, где порции посчитаны под вашу норму.
+- Программа похудения: умеренный дефицит, план ходьбы на неделю, цель по шагам, которая растёт постепенно, и первая цель по весу. До 18 лет и при низком весе дефицит не назначается.
 
 **Прогресс**
 - Графики веса, замеров и силы.
