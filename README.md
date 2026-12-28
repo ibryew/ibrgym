@@ -1,3 +1,5 @@
+<img src="icon-192.png" width="96" alt="IbrGym logo">
+
 # IbrGym
 
 **Know what to lift on your next set.** IbrGym is a phone-first workout, food and progress app. It suggests the weight, reps and rest for every set, works out your calorie and protein target, and shows what is holding back your progress.
