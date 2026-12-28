@@ -1,10 +1,82 @@
 # IbrGym
 
+**Know what to lift on your next set.** IbrGym is a phone-first workout, food and progress app. It suggests the weight, reps and rest for every set, works out your calorie and protein target, and shows what is holding back your progress.
+
+[![Open the app](https://img.shields.io/badge/Open_the_app-2447f0?style=for-the-badge)](https://ibryew.github.io/ibrgym/)
+![Free](https://img.shields.io/badge/price-free-0b6b3a?style=for-the-badge)
+![Languages](https://img.shields.io/badge/languages-EN_·_RU_·_AZ-32373e?style=for-the-badge)
+<!-- users -->
+
+English · [Русский](#русский)
+
+<p>
+  <img src="docs/en/today.png" width="24%" alt="Today screen: the day's workout and food target">
+  <img src="docs/en/workout.png" width="24%" alt="Workout: green hint for the next set and a rest timer">
+  <img src="docs/en/program.png" width="24%" alt="Program: training days and a map of the working muscles">
+  <img src="docs/en/growth.png" width="24%" alt="Muscle growth: weekly check">
+</p>
+
+Screenshots show sample data.
+
+## Features
+
+**Training**
+- A program built around your goal, level, training days and equipment, covering every major muscle, including shoulders and arms.
+- A green hint for each set: weight, reps, reps in reserve and rest. It adapts to how the last set went.
+- An anatomical muscle map on every exercise, showing the main and helper muscles.
+- A rest timer that also records how long you actually rested.
+- Swap, add or remove exercises in the middle of a workout.
+- After the workout: records, a short review and the weights to start with next time.
+- Sets are saved offline and sent when the connection returns.
+
+**Food**
+- Calorie and protein targets from the Mifflin–St Jeor formula, with the calculation shown.
+- 121 foods with [USDA FoodData Central](https://fdc.nal.usda.gov/) data, your own foods and saved meals.
+- A sample day with portions scaled to your target.
+
+**Progress**
+- Charts for body weight, measurements and strength.
+- Private progress photos that only you can open.
+- A weekly check of consistency, volume, load, protein, calories and sleep.
+
+## Get started
+
+1. Open [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) and create an account.
+2. Confirm your email with the link you receive.
+3. Answer a few questions. Your program and food target are ready.
+4. To use it like an app: on iPhone, in Safari choose Share → Add to Home Screen; on Android, in Chrome open the menu → Install app.
+
+## Built with safety limits
+
+- At most 8 exercises and 22 sets a day, and no more than one heavy lower-back exercise.
+- A gentle start for beginners and after a break, and lower volume for people under 18 or from 60.
+- Weight goes up only after every set reaches the top of its range with reps to spare and steady technique, and only when you confirm it.
+- If you report pain, the app does not suggest a heavier weight.
+- The rules draw on research into [training volume](https://doi.org/10.1080/02640414.2016.1210197), [rest between sets](https://doi.org/10.1519/JSC.0000000000001272) and [protein](https://doi.org/10.1136/bjsports-2017-097608). The exact daily limits are our own cautious choice.
+
+## Privacy
+
+Access rules in the database and file storage let each person see only their own records and photos.
+
+## Status
+
+AI food photo recognition and AI explanations are not connected yet. The app says so where they would appear. Everything else works without AI.
+
+## Technology
+
+React, TypeScript, Vite and Supabase. This repository holds the built site, not the source code.
+
+## Important
+
+Strength training carries a risk of injury. The program is created automatically and is general in nature. It is not medical care and does not replace a doctor or a coach. You train by your own decision and at your own risk. To the extent the law allows, the creators of IbrGym are not liable for injury or harm to health.
+
+---
+
+## Русский
+
 **Тренировки, питание и прогресс в одном приложении для телефона.** Подсказывает вес, повторения и отдых для каждого подхода, считает норму еды и показывает, что мешает расти.
 
-### [Открыть приложение](https://ibryew.github.io/ibrgym/)
-
-Русский · [English](#english)
+**[Открыть приложение](https://ibryew.github.io/ibrgym/)**
 
 <p>
   <img src="docs/today.png" width="260" alt="Главный экран: тренировка на сегодня и норма еды">
@@ -15,7 +87,7 @@
 
 На снимках данные для примера.
 
-## Что умеет
+### Что умеет
 
 **Тренировки**
 - Программа под цель, уровень, дни и оборудование. Плечи, бицепс и трицепс входят в неё наравне с базовыми упражнениями.
@@ -39,46 +111,28 @@
 
 Интерфейс есть на русском, азербайджанском и английском.
 
-## Как начать
+### Как начать
 
 1. Откройте [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) и создайте аккаунт.
 2. Подтвердите почту по ссылке из письма.
 3. Ответьте на вопросы, и программа с нормой еды будут готовы.
 4. Чтобы открывать как приложение, на iPhone в Safari выберите «Поделиться» → «На экран „Домой“», на Android в Chrome — меню → «Установить приложение».
 
-## Как принимаются решения
+### Как принимаются решения
 
 - Вес растёт, когда все подходы дошли до верха диапазона с запасом и ровной техникой. Прибавку подтверждаете вы.
 - После отметки о боли приложение не предлагает повышать вес.
 - Правила опираются на исследования об [объёме нагрузки](https://doi.org/10.1080/02640414.2016.1210197), [отдыхе между подходами](https://doi.org/10.1519/JSC.0000000000001272) и [белке](https://doi.org/10.1136/bjsports-2017-097608).
 - Распознавание еды по фото и пояснения ИИ готовятся: сейчас приложение пишет, что ИИ ещё не подключён.
 
-## Данные и безопасность
+### Данные и безопасность
 
 Доступ к записям и фотографиям ограничен на уровне базы и хранилища: каждый видит только своё. IbrGym не ставит диагнозов и не заменяет врача или тренера.
 
-## Технологии
+### Технологии
 
 React, TypeScript, Vite, Supabase. В этом репозитории лежит собранная версия сайта.
 
----
-
-## English
-
-**Workouts, food and progress in one phone app.** IbrGym suggests the weight, reps and rest for every set, works out your food target and shows what is holding back your progress.
-
-**[Open the app](https://ibryew.github.io/ibrgym/)**, create an account, confirm your email and answer a few questions.
-
-- A program for your goal, level, schedule and equipment, with direct shoulder and arm work.
-- Green hints for each set, based on how the last one went. Load increases need your approval, and pain never leads to a heavier suggestion.
-- A body map on every exercise shows the main and helper muscles.
-- Measured rest between sets. Swap, add or remove exercises mid-workout, and log sets offline.
-- Calorie and protein targets with the formula shown, 121 foods from USDA data and a sample day scaled to your target.
-- Charts, private progress photos and a weekly check of training, food and sleep.
-- Available in Russian, Azerbaijani and English.
-
-AI photo recognition is not connected yet. This repository holds the built site. IbrGym does not diagnose and does not replace a doctor or a coach.
-
-## Важно
+### Важно
 
 Силовые тренировки связаны с риском травм. Программа составляется автоматически и носит общий характер: занимайтесь по своему решению и под свою ответственность. Создатели IbrGym не отвечают за травмы и вред здоровью в пределах, допустимых законом.
