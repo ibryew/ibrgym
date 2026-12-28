@@ -55,7 +55,7 @@ Screenshots show sample data.
 
 ## Privacy
 
-Access rules in the database and file storage let each person see only their own records and photos.
+Access rules in the database and file storage let each person see only their own records and photos. There are no ads, trackers or advertising cookies. You can download your data or delete your account with everything in it from your profile. Read the [privacy policy](https://ibryew.github.io/ibrgym/#privacy) and the [terms of use](https://ibryew.github.io/ibrgym/#terms). The app is for people aged 16 and over.
 
 ## Status
 
@@ -127,7 +127,7 @@ Strength training carries a risk of injury. The program is created automatically
 
 ### Данные и безопасность
 
-Доступ к записям и фотографиям ограничен на уровне базы и хранилища: каждый видит только своё. IbrGym не ставит диагнозов и не заменяет врача или тренера.
+Доступ к записям и фотографиям ограничен на уровне базы и хранилища: каждый видит только своё. Рекламы и слежки нет. Данные можно скачать, а аккаунт со всеми записями удалить в профиле. Есть [политика конфиденциальности](https://ibryew.github.io/ibrgym/#privacy) и [условия использования](https://ibryew.github.io/ibrgym/#terms). Приложение для людей от 16 лет. IbrGym не ставит диагнозов и не заменяет врача или тренера.
 
 ### Технологии
 
