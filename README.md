@@ -71,6 +71,10 @@ Screenshots show sample data.
 
 Access rules in the database and file storage keep each person's records and photos closed to other users. If you join Friends, the friends you accept see your chosen name, workout count, series and rest mark. There are no ads, trackers or advertising cookies. You can download your data or delete your account with everything in it from your profile. Read the [privacy policy](https://ibryew.github.io/ibrgym/#privacy) and the [terms of use](https://ibryew.github.io/ibrgym/#terms). The app is for people aged 16 and over.
 
+## Contact
+
+Questions, ideas and problem reports: [ibrgymm@gmail.com](mailto:ibrgymm@gmail.com) or "Write to the author" in your profile in the app.
+
 ## Status
 
 AI food photo recognition and AI explanations are not connected yet. The app says so where they would appear. Everything else works without AI.
@@ -152,6 +156,10 @@ Strength training carries a risk of injury. The program is created automatically
 ### Данные и безопасность
 
 Доступ к записям и фотографиям ограничен на уровне базы и хранилища: другие пользователи их не видят. Если вы участвуете в «Друзьях», принятые вами друзья видят имя, число тренировок, серию и отдых. Рекламы и слежки нет. Данные можно скачать, а аккаунт со всеми записями удалить в профиле. Есть [политика конфиденциальности](https://ibryew.github.io/ibrgym/#privacy) и [условия использования](https://ibryew.github.io/ibrgym/#terms). Приложение для людей от 16 лет. IbrGym не ставит диагнозов и не заменяет врача или тренера.
+
+### Связь
+
+Вопросы, идеи и сообщения об ошибках: [ibrgymm@gmail.com](mailto:ibrgymm@gmail.com) или «Написать автору» в профиле приложения.
 
 ### Технологии
 
