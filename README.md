@@ -53,6 +53,7 @@ Screenshots show sample data.
 - At most 8 exercises and 22 sets a day, and no more than one heavy lower-back exercise.
 - A gentle start for beginners and after a break, and lower volume for people under 18 or from 60.
 - Weight goes up only after every set reaches the top of its range with reps to spare and steady technique, and only when you confirm it.
+- An animated figure shows the correct technique of all 70 exercises, with the working muscles in red.
 - If you report pain, the app does not suggest a heavier weight.
 - The rules draw on research into [training volume](https://doi.org/10.1080/02640414.2016.1210197), [rest between sets](https://doi.org/10.1519/JSC.0000000000001272) and [protein](https://doi.org/10.1136/bjsports-2017-097608). The exact daily limits are our own cautious choice.
 
@@ -125,6 +126,7 @@ Strength training carries a risk of injury. The program is created automatically
 ### Как принимаются решения
 
 - Вес растёт, когда все подходы дошли до верха диапазона с запасом и ровной техникой. Прибавку подтверждаете вы.
+- Анимированная фигура показывает правильную технику каждого из 70 упражнений, работающие мышцы выделены красным.
 - После отметки о боли приложение не предлагает повышать вес.
 - Правила опираются на исследования об [объёме нагрузки](https://doi.org/10.1080/02640414.2016.1210197), [отдыхе между подходами](https://doi.org/10.1519/JSC.0000000000001272) и [белке](https://doi.org/10.1136/bjsports-2017-097608).
 - Распознавание еды по фото и пояснения ИИ готовятся: сейчас приложение пишет, что ИИ ещё не подключён.
