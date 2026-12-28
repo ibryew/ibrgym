@@ -15,6 +15,10 @@ English · [Русский](#русский)
   <img src="docs/en/today.png" width="24%" alt="Today screen: the day's workout and food target">
   <img src="docs/en/workout.png" width="24%" alt="Workout: green hint for the next set and a rest timer">
   <img src="docs/en/program.png" width="24%" alt="Program: training days and a map of the working muscles">
+  <img src="docs/en/technique.png" width="24%" alt="Technique film: a 3D figure with the working muscles in red">
+</p>
+<p>
+  <img src="docs/en/friends.png" width="24%" alt="Friends: a shared weekly goal and a table of who keeps to their plan">
   <img src="docs/en/growth.png" width="24%" alt="Muscle growth: weekly check">
 </p>
 
@@ -25,11 +29,17 @@ Screenshots show sample data.
 **Training**
 - A program built around your goal, level, training days and equipment, covering every major muscle, including shoulders and arms.
 - A green hint for each set: weight, reps, reps in reserve and rest. It adapts to how the last set went.
-- An anatomical muscle map on every exercise, showing the main and helper muscles.
+- A 3D technique film for all 70 exercises from two sides: every muscle is visible and the working ones are red.
 - A rest timer that also records how long you actually rested.
 - Swap, add or remove exercises in the middle of a workout.
 - After the workout: records, a short review and the weights to start with next time.
 - Sets are saved offline and sent when the connection returns.
+
+**Friends**
+- Compete in keeping to your own plan, not in kilograms: weights are never compared and extra workouts bring nothing.
+- A shared weekly goal, support for a friend, and rest weeks that do not break your series.
+- Optional. Friends see only the name you chose, your workout count, your series and a rest mark.
+- A picture of a finished workout for your stories, without weights or body data.
 
 **Food**
 - Calorie and protein targets from the Mifflin–St Jeor formula, with the calculation shown.
@@ -46,20 +56,20 @@ Screenshots show sample data.
 
 1. Open [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) and create an account with your email and a password.
 2. Answer a few questions. Your program and food target are ready.
-3. To use it like an app: on iPhone, in Safari choose Share → Add to Home Screen; on Android, in Chrome open the menu → Install app.
+3. To install it on your phone, open [ibryew.github.io/ibrgym/#install](https://ibryew.github.io/ibrgym/#install). On Android it is one button; on iPhone the page shows three steps for Safari. It is free and needs no app store.
 
 ## Built with safety limits
 
 - At most 8 exercises and 22 sets a day, and no more than one heavy lower-back exercise.
 - A gentle start for beginners and after a break, and lower volume for people under 18 or from 60.
 - Weight goes up only after every set reaches the top of its range with reps to spare and steady technique, and only when you confirm it.
-- An animated figure shows the correct technique of all 70 exercises, with the working muscles in red.
-- If you report pain, the app does not suggest a heavier weight.
+- The films show an example of the technique; they do not know your body.
+- If you report pain, the app suggests no weight for that exercise until you have done it again without pain.
 - The rules draw on research into [training volume](https://doi.org/10.1080/02640414.2016.1210197), [rest between sets](https://doi.org/10.1519/JSC.0000000000001272) and [protein](https://doi.org/10.1136/bjsports-2017-097608). The exact daily limits are our own cautious choice.
 
 ## Privacy
 
-Access rules in the database and file storage let each person see only their own records and photos. There are no ads, trackers or advertising cookies. You can download your data or delete your account with everything in it from your profile. Read the [privacy policy](https://ibryew.github.io/ibrgym/#privacy) and the [terms of use](https://ibryew.github.io/ibrgym/#terms). The app is for people aged 16 and over.
+Access rules in the database and file storage keep each person's records and photos closed to other users. If you join Friends, the friends you accept see your chosen name, workout count, series and rest mark. There are no ads, trackers or advertising cookies. You can download your data or delete your account with everything in it from your profile. Read the [privacy policy](https://ibryew.github.io/ibrgym/#privacy) and the [terms of use](https://ibryew.github.io/ibrgym/#terms). The app is for people aged 16 and over.
 
 ## Status
 
@@ -87,6 +97,8 @@ Strength training carries a risk of injury. The program is created automatically
   <img src="docs/today.png" width="260" alt="Главный экран: тренировка на сегодня и норма еды">
   <img src="docs/workout.png" width="260" alt="Тренировка: зелёная подсказка к следующему подходу">
   <img src="docs/program.png" width="260" alt="Программа: дни недели и схема работающих мышц">
+  <img src="docs/technique.png" width="260" alt="Ролик техники: объёмная фигура, работающие мышцы красные">
+  <img src="docs/friends.png" width="260" alt="Друзья: общая цель недели и таблица">
   <img src="docs/growth.png" width="260" alt="Раздел «Рост мышц»: проверка недели">
 </p>
 
@@ -98,11 +110,17 @@ Strength training carries a risk of injury. The program is created automatically
 - Программа под цель, уровень, дни и оборудование. Плечи, бицепс и трицепс входят в неё наравне с базовыми упражнениями.
 - Зелёная подсказка к каждому подходу: вес, повторения, сколько оставить в запасе и сколько отдыхать. Она меняется по результату прошлого подхода.
 - Пределы безопасности: до 8 упражнений и 22 подходов в день, не больше одного тяжёлого упражнения на поясницу, мягкий старт для новичков и после перерыва.
-- Схема тела у каждого упражнения: какие мышцы работают, а какие помогают.
+- Объёмный ролик техники для всех 70 упражнений с двух сторон: видна каждая мышца, работающие выделены красным.
 - Таймер и подсчёт отдыха между подходами.
 - Упражнения можно заменять, добавлять и убирать прямо во время тренировки.
 - После тренировки: рекорды, разбор и веса, с которых начать в следующий раз.
 - Подходы сохраняются без интернета и отправляются, когда связь появится.
+
+**Друзья**
+- Соревнование в регулярности, а не в килограммах: веса не сравниваются, лишние тренировки ничего не дают.
+- Общая цель на неделю, поддержка друга и недели отдыха, которые не прерывают серию.
+- По желанию. Друзья видят только выбранное имя, число тренировок, серию и отметку отдыха.
+- Картинка о тренировке для сторис, без весов и данных о теле.
 
 **Питание**
 - Норма калорий и белка по формуле Миффлина — Сан-Жеора, с объяснением расчёта.
@@ -121,19 +139,19 @@ Strength training carries a risk of injury. The program is created automatically
 
 1. Откройте [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) и создайте аккаунт: почта и пароль.
 2. Ответьте на вопросы, и программа с нормой еды будут готовы.
-3. Чтобы открывать как приложение, на iPhone в Safari выберите «Поделиться» → «На экран „Домой“», на Android в Chrome — меню → «Установить приложение».
+3. Чтобы установить на телефон, откройте [ibryew.github.io/ibrgym/#install](https://ibryew.github.io/ibrgym/#install). На Android это одна кнопка, для iPhone там три шага в Safari. Бесплатно и без магазина приложений.
 
 ### Как принимаются решения
 
 - Вес растёт, когда все подходы дошли до верха диапазона с запасом и ровной техникой. Прибавку подтверждаете вы.
-- Анимированная фигура показывает правильную технику каждого из 70 упражнений, работающие мышцы выделены красным.
-- После отметки о боли приложение не предлагает повышать вес.
+- Ролики показывают пример техники и не учитывают особенности вашего тела.
+- После отметки о боли приложение не предлагает вес в этом упражнении, пока вы не сделаете его снова без боли.
 - Правила опираются на исследования об [объёме нагрузки](https://doi.org/10.1080/02640414.2016.1210197), [отдыхе между подходами](https://doi.org/10.1519/JSC.0000000000001272) и [белке](https://doi.org/10.1136/bjsports-2017-097608).
 - Распознавание еды по фото и пояснения ИИ готовятся: сейчас приложение пишет, что ИИ ещё не подключён.
 
 ### Данные и безопасность
 
-Доступ к записям и фотографиям ограничен на уровне базы и хранилища: каждый видит только своё. Рекламы и слежки нет. Данные можно скачать, а аккаунт со всеми записями удалить в профиле. Есть [политика конфиденциальности](https://ibryew.github.io/ibrgym/#privacy) и [условия использования](https://ibryew.github.io/ibrgym/#terms). Приложение для людей от 16 лет. IbrGym не ставит диагнозов и не заменяет врача или тренера.
+Доступ к записям и фотографиям ограничен на уровне базы и хранилища: другие пользователи их не видят. Если вы участвуете в «Друзьях», принятые вами друзья видят имя, число тренировок, серию и отдых. Рекламы и слежки нет. Данные можно скачать, а аккаунт со всеми записями удалить в профиле. Есть [политика конфиденциальности](https://ibryew.github.io/ibrgym/#privacy) и [условия использования](https://ibryew.github.io/ibrgym/#terms). Приложение для людей от 16 лет. IbrGym не ставит диагнозов и не заменяет врача или тренера.
 
 ### Технологии
 

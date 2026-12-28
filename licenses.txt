@@ -1,7 +1,7 @@
 IbrGym uses the following third-party work.
 
 Food data: U.S. Department of Agriculture, Agricultural Research Service, FoodData Central, SR Legacy. Public domain.
-Muscle charts, exercise figures and icons were drawn for IbrGym.
+Muscle charts, the anatomical figure in the exercise films and the icons were made for IbrGym.
 
 ------------------------------------------------------------------------
 
