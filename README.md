@@ -5,7 +5,7 @@
 [![Open the app](https://img.shields.io/badge/Open_the_app-2447f0?style=for-the-badge)](https://ibryew.github.io/ibrgym/)
 ![Free](https://img.shields.io/badge/price-free-0b6b3a?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/languages-EN_·_RU_·_AZ-32373e?style=for-the-badge)
-<!-- users -->
+![Users](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqzgsszfqnccidrcvjpea.supabase.co%2Frest%2Fv1%2Frpc%2Fuser_count%3Fapikey%3Dsb_publishable_xarl7RqqwG5Hu2RejKG0Yg_Op1mvFza&query=%24.users&label=users&style=for-the-badge&color=2447f0)
 
 English · [Русский](#русский)
 
@@ -41,10 +41,9 @@ Screenshots show sample data.
 
 ## Get started
 
-1. Open [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) and create an account.
-2. Confirm your email with the link you receive.
-3. Answer a few questions. Your program and food target are ready.
-4. To use it like an app: on iPhone, in Safari choose Share → Add to Home Screen; on Android, in Chrome open the menu → Install app.
+1. Open [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) and create an account with your email and a password.
+2. Answer a few questions. Your program and food target are ready.
+3. To use it like an app: on iPhone, in Safari choose Share → Add to Home Screen; on Android, in Chrome open the menu → Install app.
 
 ## Built with safety limits
 
@@ -77,6 +76,8 @@ Strength training carries a risk of injury. The program is created automatically
 **Тренировки, питание и прогресс в одном приложении для телефона.** Подсказывает вес, повторения и отдых для каждого подхода, считает норму еды и показывает, что мешает расти.
 
 **[Открыть приложение](https://ibryew.github.io/ibrgym/)**
+
+![Число пользователей](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fqzgsszfqnccidrcvjpea.supabase.co%2Frest%2Fv1%2Frpc%2Fuser_count%3Fapikey%3Dsb_publishable_xarl7RqqwG5Hu2RejKG0Yg_Op1mvFza&query=%24.users&label=%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D0%B8&style=for-the-badge&color=2447f0)
 
 <p>
   <img src="docs/today.png" width="260" alt="Главный экран: тренировка на сегодня и норма еды">
@@ -113,10 +114,9 @@ Strength training carries a risk of injury. The program is created automatically
 
 ### Как начать
 
-1. Откройте [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) и создайте аккаунт.
-2. Подтвердите почту по ссылке из письма.
-3. Ответьте на вопросы, и программа с нормой еды будут готовы.
-4. Чтобы открывать как приложение, на iPhone в Safari выберите «Поделиться» → «На экран „Домой“», на Android в Chrome — меню → «Установить приложение».
+1. Откройте [ibryew.github.io/ibrgym](https://ibryew.github.io/ibrgym/) и создайте аккаунт: почта и пароль.
+2. Ответьте на вопросы, и программа с нормой еды будут готовы.
+3. Чтобы открывать как приложение, на iPhone в Safari выберите «Поделиться» → «На экран „Домой“», на Android в Chrome — меню → «Установить приложение».
 
 ### Как принимаются решения
 
