@@ -78,3 +78,7 @@ React, TypeScript, Vite, Supabase. В этом репозитории лежит
 - Available in Russian, Azerbaijani and English.
 
 AI photo recognition is not connected yet. This repository holds the built site. IbrGym does not diagnose and does not replace a doctor or a coach.
+
+## Важно
+
+Силовые тренировки связаны с риском травм. Программа составляется автоматически и носит общий характер: занимайтесь по своему решению и под свою ответственность. Создатели IbrGym не отвечают за травмы и вред здоровью в пределах, допустимых законом.
