@@ -73,7 +73,7 @@ Access rules in the database and file storage keep each person's records and pho
 
 ## Contact
 
-Questions, ideas and problem reports: [ibrgymm@gmail.com](mailto:ibrgymm@gmail.com) or "Write to the author" in your profile in the app.
+Questions, ideas and problem reports: [ibrgym.app@gmail.com](mailto:ibrgym.app@gmail.com) or "Write to the author" in your profile in the app.
 
 ## Status
 
@@ -159,7 +159,7 @@ Strength training carries a risk of injury. The program is created automatically
 
 ### Связь
 
-Вопросы, идеи и сообщения об ошибках: [ibrgymm@gmail.com](mailto:ibrgymm@gmail.com) или «Написать автору» в профиле приложения.
+Вопросы, идеи и сообщения об ошибках: [ibrgym.app@gmail.com](mailto:ibrgym.app@gmail.com) или «Написать автору» в профиле приложения.
 
 ### Технологии
 
