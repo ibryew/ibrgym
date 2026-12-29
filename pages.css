@@ -9,7 +9,7 @@ a { color: var(--accent) } :focus-visible { outline: 3px solid var(--accent); ou
 h1 { font-size: clamp(1.7rem, 5vw, 2.5rem); line-height: 1.15; margin: 12px 0 16px; text-wrap: balance } h2 { font-size: 1.25rem; margin: 30px 0 8px }
 p, ul, ol { max-width: 68ch; margin: 0 0 12px } li { margin-bottom: 6px } .lead { font-size: 1.15rem }
 .films { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px } figure { margin: 0 } video { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 16px; background: #101214 } figcaption { color: var(--soft); padding-top: 6px }
-.safe { margin-top: 18px; padding: 14px 16px; background: var(--panel); border-radius: 14px; max-width: none }
+.safe { margin: 18px 0; padding: 14px 16px; background: light-dark(#fff4e2, #2c2216); border: 1px solid light-dark(#e0b27a, #6b4a24); border-radius: 14px } .safe b { color: light-dark(#8a4b00, #f0b66e) } .safe strong { color: var(--ink) } .safe p { margin: 6px 0 0; max-width: none }
 section { background: var(--panel); border-radius: 18px; padding: 4px 20px 22px; margin-top: 34px }
 .btn { display: inline-block; background: var(--accent); color: var(--on); font-weight: 650; text-decoration: none; border-radius: 14px; padding: 13px 24px }
 .moves { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 10px } .move { display: flex; align-items: center; gap: 14px; background: var(--panel); border-radius: 14px; padding: 8px; color: var(--ink); text-decoration: none; font-weight: 600 } .move img { width: 72px; height: 72px; border-radius: 10px }
